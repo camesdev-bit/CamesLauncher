@@ -1,5 +1,6 @@
 package com.zfl.launcher.ui.settings
 
+import androidx.compose.material.icons.rounded.Delete
 import android.os.Build
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
@@ -360,6 +361,18 @@ fun HomeScreenSettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
         item {
             SettingsCard {
                 SwitchRow(stringResource(R.string.layout_lock), settings.layoutLocked, vm.settings::setLayoutLocked)
+                var confirm by remember { mutableStateOf(false) }
+                if (!settings.layoutLocked) {
+                    NavRow(
+                        Icons.Rounded.Delete,
+                        stringResource(if (confirm) R.string.home_remove_all_confirm else R.string.home_remove_all),
+                        onClick = {
+                            if (confirm) vm.removeAllFromHome()
+                            confirm = !confirm
+                        },
+                        tileColor = SettingsStyle.Tile.Gray,
+                    )
+                }
             }
         }
     }

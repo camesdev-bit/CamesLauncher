@@ -578,4 +578,6 @@
     <string name="backup_pre_update_section">Before Updates</string>
     <string name="backup_pre_update_row">%1$s → %2$s</string>
     <string name="search_kw_update">update software version upgrade release new</string>
+    <string name="home_remove_all">Remove all apps from Home Screen</string>
+    <string name="home_remove_all_confirm">Tap again to remove all</string>
 </resources>

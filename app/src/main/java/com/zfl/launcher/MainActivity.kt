@@ -334,10 +334,8 @@ class MainActivity : ComponentActivity(), LauncherActions {
     }
 
     override fun launchFromIcon(app: AppInfo, bounds: Rect) {
-        // Animations off in system settings: the card would jump straight to full; launch plainly.
-        val animatorScale = android.provider.Settings.Global.getFloat(contentResolver, android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f)
-        if (vm.settings.state.value.openCloseAnimation && animatorScale > 0f && app.packageName != packageName &&
-            appTransitions.start(app, bounds) { launchApp(app, bounds, fromOverlay = true) }) return
+        // One system animation only: the app grows out of its icon. Drawing our own card first
+        // made some ROMs play a second, sideways transition after it.
         launch(app, bounds)
     }
 

@@ -1,5 +1,6 @@
 package com.zfl.launcher.ui.settings
 
+import com.zfl.launcher.data.removeFromHome
 import android.app.Application
 import android.net.Uri
 import androidx.compose.ui.graphics.ImageBitmap
@@ -167,6 +168,18 @@ class SettingsViewModel(app: Application) : AndroidViewModel(app) {
         if (starterWidgetOf(saved) == choice) return
         val prefs = settings.state.value
         layoutRepository.update(currentLayout(repository.apps.value, prefs).withStarterWidget(choice, prefs.dockSlots))
+    }
+
+    /** Takes every app off the home pages (dock and widgets stay); the apps stay installed. */
+    fun removeAllFromHome() {
+        val prefs = settings.state.value
+        if (prefs.layoutLocked) return
+        viewModelScope.launch {
+            var next = currentLayout(repository.apps.value, prefs)
+            val keys = next.allAppKeys() - next.copy(pages = emptyList()).allAppKeys()
+            keys.forEach { next = next.removeFromHome(it, prefs.dockSlots) }
+            layoutRepository.update(next)
+        }
     }
 
     // region App Library
