@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The selected photo lives in noBackupFilesDir. Its source choice belongs to this device too. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="glass_source.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="glass_source.xml" />
+    </device-transfer>
+</data-extraction-rules>
