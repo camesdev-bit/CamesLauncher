@@ -66,6 +66,7 @@ internal fun buildEntries(
     onDismiss: () -> Unit,
     onToggleDock: (HomeEntry) -> Unit,
     onHide: (AppInfo) -> Unit,
+    onRemoveFromHome: (AppInfo) -> Unit,
     onEditHome: () -> Unit,
     onRenameFolder: (FolderEntry, Rect) -> Unit,
     onAddToHome: (AppInfo) -> Unit,
@@ -125,7 +126,10 @@ internal fun buildEntries(
             MenuAction.EditHome -> listOf(
                 MenuItem(stringResource(R.string.menu_edit_home), MenuIcon.Vector(Icons.Outlined.Apps)) { onEditHome() },
             )
-            MenuAction.RemoveApp -> listOf(
+            MenuAction.RemoveApp -> listOfNotNull(
+                MenuItem(stringResource(R.string.menu_remove_from_home), MenuIcon.Vector(Icons.Outlined.Close)) {
+                    onDismiss(); onRemoveFromHome(app!!)
+                }.takeIf { target.onHome && !target.inDock && !settings.layoutLocked },
                 MenuItem(stringResource(R.string.menu_remove_app), MenuIcon.MinusCircle, destructive = true) {
                     onDismiss(); actions.uninstall(app!!)
                 },

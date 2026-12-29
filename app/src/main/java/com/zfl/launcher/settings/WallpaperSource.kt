@@ -6,7 +6,7 @@ enum class WallpaperSource {
 
     companion object {
         fun resolve(saved: String?, granted: Boolean): WallpaperSource = when {
-            saved == null && granted -> Automatic
+            saved == null -> Automatic
             else -> entries.firstOrNull { it.name == saved } ?: Restricted
         }
     }

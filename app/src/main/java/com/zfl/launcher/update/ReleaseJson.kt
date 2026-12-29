@@ -56,7 +56,7 @@ object ReleaseJson {
     private val VERSION_CODE = Regex("\\bversionCode\\s*[:=]?\\s*(\\d{1,10})\\b")
     private val SHA256_LINE = Regex("^([0-9a-fA-F]{64})(?:\\s+\\*?(\\S.*))?$")
 
-    fun apkName(version: String): String = "ZFL-Launcher-$version.apk"
+    fun apkName(version: String): String = "CamesLauncher-$version.apk"
 
     fun parse(json: String?): ReleaseParseResult {
         if (json.isNullOrEmpty()) return ReleaseParseResult.Invalid("Empty response")

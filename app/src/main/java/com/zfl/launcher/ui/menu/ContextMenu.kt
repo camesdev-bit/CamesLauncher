@@ -114,6 +114,7 @@ fun ContextMenuOverlay(
     onDismiss: () -> Unit,
     onToggleDock: (HomeEntry) -> Unit,
     onHide: (AppInfo) -> Unit,
+    onRemoveFromHome: (AppInfo) -> Unit,
     onEditHome: () -> Unit,
     onRenameFolder: (FolderEntry, Rect) -> Unit,
     onAddToHome: (AppInfo) -> Unit,
@@ -139,7 +140,7 @@ fun ContextMenuOverlay(
     val entries = if (widget != null) {
         widgetEntries(widget, settings.hiddenMenuActions, settings.layoutLocked, onEditHome, widgetActions)
     } else {
-        buildEntries(current, settings, dockIsFull, onDismiss, onToggleDock, onHide, onEditHome, onRenameFolder, onAddToHome, library, actions)
+        buildEntries(current, settings, dockIsFull, onDismiss, onToggleDock, onHide, onRemoveFromHome, onEditHome, onRenameFolder, onAddToHome, library, actions)
     }
 
     BoxWithConstraints(

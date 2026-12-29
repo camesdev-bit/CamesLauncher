@@ -1,5 +1,8 @@
 package com.zfl.launcher.ui.onboarding
 
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
 import androidx.compose.material.icons.Icons
@@ -134,7 +137,7 @@ internal fun MenuStep(vm: SettingsViewModel, progress: StepProgress?, onNext: ()
  * finishes the setup and stays in the settings app.
  */
 @Composable
-internal fun DoneStep(actions: SettingsActions, onOpenSettings: () -> Unit) {
+internal fun DoneStep(actions: SettingsActions, onEmptyHome: () -> Unit, onOpenSettings: () -> Unit) {
     val isHome = actions.isDefaultHome
     StepScaffold(
         progress = null,
@@ -145,5 +148,10 @@ internal fun DoneStep(actions: SettingsActions, onOpenSettings: () -> Unit) {
         secondaryText = stringResource(R.string.onboarding_open_settings),
         onSecondary = onOpenSettings,
         header = { AppLogo() },
-    )
+    ) {
+        var emptied by remember { mutableStateOf(false) }
+        TextButton(onClick = { onEmptyHome(); emptied = true }, enabled = !emptied) {
+            Text(stringResource(R.string.onboarding_empty_home) + if (emptied) " ✓" else "")
+        }
+    }
 }

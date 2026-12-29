@@ -108,7 +108,7 @@ fun gridFrame(
 
 /** Dock icon size: the dock's own, smaller when [slots] icons wouldn't fit [width] with a gap between them. */
 fun dockIconSize(width: Dp, slots: Int, metrics: AreaMetrics): Dp =
-    min(metrics.iconSize, max(width / slots.coerceAtLeast(1) - Tokens.MinIconGap, Tokens.MinIconSize))
+    min(max(metrics.iconSize - 10.dp, Tokens.MinIconSize), max(width / slots.coerceAtLeast(1) - Tokens.MinIconGap, Tokens.MinIconSize))
 
 /** What one icon in a grid or the dock is drawn with. */
 @Immutable

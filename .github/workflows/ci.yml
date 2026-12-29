@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -46,12 +46,22 @@ jobs:
           org.gradle.workers.max=4
           EOF
 
-      - name: Build release APK
-        run: ./gradlew :app:assembleRelease --stacktrace
-
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: CamesLauncher-apk
-          path: app/build/outputs/apk/release/*.apk
-          retention-days: 14
+      - name: Sign, build and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEY_B64: ${{ secrets.KEYSTORE_BASE64 }}
+          ZFL_KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          ZFL_KEY_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          ZFL_KEY_ALIAS: cames
+        run: |
+          if [ -z "$KEY_B64" ]; then echo "::error::Secret KEYSTORE_BASE64 belum diisi"; exit 1; fi
+          echo "$KEY_B64" | base64 -d > "$RUNNER_TEMP/cames.p12"
+          export ZFL_KEYSTORE_FILE="$RUNNER_TEMP/cames.p12"
+          code=$((100 + GITHUB_RUN_NUMBER)); ver="4.1.$GITHUB_RUN_NUMBER"
+          sed -i "s/versionCode = [0-9]*/versionCode = $code/; s/versionName = \"[^\"]*\"/versionName = \"$ver\"/" app/build.gradle.kts
+          sed -i "s#const val REPOSITORY: String = \"\"#const val REPOSITORY: String = \"$GITHUB_REPOSITORY\"#" app/src/main/java/com/zfl/launcher/update/ReleaseJson.kt
+          ./gradlew :app:assembleRelease --stacktrace
+          apk="CamesLauncher-$ver.apk"
+          cp app/build/outputs/apk/release/*.apk "$apk"
+          sha256sum "$apk" > "$apk.sha256"
+          gh release create "v$ver" "$apk" "$apk.sha256" --title "CamesLauncher $ver" --notes "versionCode $code" --target "$GITHUB_SHA" --latest

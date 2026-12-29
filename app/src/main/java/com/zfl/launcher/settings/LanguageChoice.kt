@@ -7,6 +7,8 @@ package com.zfl.launcher.settings
  */
 val FLAG_REGIONS: Map<String, String> = mapOf(
     "en" to "US",
+    "id" to "ID",
+    "in" to "ID",
     "ru" to "RU",
     "pl" to "PL",
     "uk" to "UA",

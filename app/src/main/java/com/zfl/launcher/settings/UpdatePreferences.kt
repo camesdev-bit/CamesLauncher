@@ -6,7 +6,7 @@ import com.zfl.launcher.update.AppVersion
 /** Software Update options. Check times, ETags and the last notified version live in the updater's own store. */
 data class UpdatePreferences(
     /** A background check about once a day. */
-    val autoCheck: Boolean = false,
+    val autoCheck: Boolean = true,
     /** One notification when a new version is found. */
     val notify: Boolean = true,
     /** Download only on unmetered networks (Wi-Fi); background checks wait for one too. */

@@ -56,9 +56,9 @@ object Tokens {
     const val FolderScrimAlpha = 0.18f
     const val FolderDetailRevealStart = 0.35f
 
-    val DockHeight = 108.dp
-    val DockRadius = 30.dp
-    val DockSideMargin = 18.dp
+    val DockHeight = 90.dp
+    val DockRadius = 28.dp
+    val DockSideMargin = 22.dp
     val DockBottomMargin = 14.dp
 
     /** Smart Stack side dots: diameter, gap between dots and distance from the stack's edge. */

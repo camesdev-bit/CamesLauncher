@@ -130,6 +130,7 @@ internal fun HomeOverlays(
         onDismiss = vm::closeMenu,
         onToggleDock = vm::toggleDock,
         onHide = vm::hideApp,
+        onRemoveFromHome = vm::removeFromHome,
         onEditHome = vm::enterEditMode,
         onRenameFolder = { entry, bounds -> vm.openFolder(entry.id, bounds, renaming = true) },
         onAddToHome = vm::addToHome,

@@ -7,7 +7,7 @@
     <string name="glass_prompt_body">To blur the wallpaper under the dock, the launcher needs All files access. It\'s the only way Android shares the wallpaper image.</string>
 
     <!-- Long-press menu -->
-    <string name="menu_remove_app">Remove App</string>
+    <string name="menu_remove_app">Uninstall</string>
     <string name="menu_app_info">App Info</string>
     <string name="menu_add_to_dock">Add to Dock</string>
     <string name="menu_remove_from_dock">Remove from Dock</string>
@@ -580,4 +580,6 @@
     <string name="search_kw_update">update software version upgrade release new</string>
     <string name="home_remove_all">Remove all apps from Home Screen</string>
     <string name="home_remove_all_confirm">Tap again to remove all</string>
+    <string name="menu_remove_from_home">Remove from Home Screen</string>
+    <string name="onboarding_empty_home">Start with an empty Home Screen</string>
 </resources>

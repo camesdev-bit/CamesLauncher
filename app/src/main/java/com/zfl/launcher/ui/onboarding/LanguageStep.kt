@@ -45,6 +45,7 @@ import java.util.Locale
 /** Flag artwork per region of [com.zfl.launcher.settings.FLAG_REGIONS]. */
 internal val FLAG_DRAWABLES: Map<String, Int> = mapOf(
     "US" to R.drawable.flag_us,
+    "ID" to R.drawable.flag_id,
     "RU" to R.drawable.flag_ru,
     "PL" to R.drawable.flag_pl,
     "UA" to R.drawable.flag_ua,

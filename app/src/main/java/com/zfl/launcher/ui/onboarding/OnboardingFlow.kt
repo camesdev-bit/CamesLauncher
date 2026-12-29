@@ -116,7 +116,7 @@ fun OnboardingFlow(vm: SettingsViewModel, actions: SettingsActions, mode: Onboar
             OnboardingStep.Motion -> MotionStep(vm, progress, onNext = { next(step) })
             OnboardingStep.Gestures -> GesturesStep(vm, actions, progress, onNext = { next(step) })
             OnboardingStep.Menu -> MenuStep(vm, progress, onNext = { next(step) })
-            OnboardingStep.Done -> DoneStep(actions, onOpenSettings = vm.settings::completeOnboarding)
+            OnboardingStep.Done -> DoneStep(actions, onEmptyHome = vm::removeAllFromHome, onOpenSettings = vm.settings::completeOnboarding)
         }
     }
 }

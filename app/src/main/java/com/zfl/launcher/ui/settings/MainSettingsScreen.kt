@@ -223,6 +223,14 @@ fun MainSettingsScreen(vm: SettingsViewModel, actions: SettingsActions, navigate
                     value = locale.getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) },
                     tileColor = SettingsStyle.Tile.Blue,
                 )
+                NavRow(
+                    Icons.Rounded.Update,
+                    stringResource(R.string.row_software_update),
+                    onClick = { navigate(SettingsRoute.Update) },
+                    tileColor = SettingsStyle.Tile.Gray,
+                    badgeDescription = stringResource(R.string.update_badge_description)
+                        .takeIf { UpdatePolicy.showsBadge(updateState, settings.updates.skippedVersion) },
+                )
             }
         }
 
