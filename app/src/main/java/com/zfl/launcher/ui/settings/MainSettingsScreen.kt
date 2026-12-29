@@ -223,21 +223,13 @@ fun MainSettingsScreen(vm: SettingsViewModel, actions: SettingsActions, navigate
                     value = locale.getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) },
                     tileColor = SettingsStyle.Tile.Blue,
                 )
-                NavRow(
-                    Icons.Rounded.Update,
-                    stringResource(R.string.row_software_update),
-                    onClick = { navigate(SettingsRoute.Update) },
-                    tileColor = SettingsStyle.Tile.Gray,
-                    badgeDescription = stringResource(R.string.update_badge_description)
-                        .takeIf { UpdatePolicy.showsBadge(updateState, settings.updates.skippedVersion) },
-                )
             }
         }
 
         item { SectionHeader(stringResource(R.string.settings_section_about)) }
         item {
             SettingsCard {
-                NavRow(Icons.Rounded.Info, stringResource(R.string.row_version), onClick = null, value = actions.versionName)
+                NavRow(Icons.Rounded.Info, stringResource(R.string.row_version), onClick = { navigate(SettingsRoute.Update) }, value = actions.versionName)
                 NavRow(Icons.Rounded.Gavel, stringResource(R.string.row_license), onClick = { navigate(SettingsRoute.License) }, value = "GPL-3.0+")
             }
         }
