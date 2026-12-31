@@ -1,0 +1,15 @@
+<resources>
+    <string name="source_title">Latar Kaca</string>
+    <string name="photo_private">Pribadi · Satu foto</string>
+    <string name="photo_auto">Otomatis · Disarankan</string>
+    <string name="photo_off">Hanya warna</string>
+    <string name="photo_replace">Ganti gambar</string>
+    <string name="photo_delete">Hapus salinan lokal</string>
+    <string name="photo_error">Gambar gagal disimpan</string>
+    <string name="photo_info">Pribadi memakai salinan satu foto. Pilih lagi kalau wallpaper berganti.</string>
+    <string name="source_dismiss">Sembunyikan permanen</string>
+    <string name="swipe_sensitivity">Kepekaan geser</string>
+    <string name="swipe_low">Rendah</string>
+    <string name="swipe_standard">Standar</string>
+    <string name="swipe_high">Tinggi</string>
+</resources>

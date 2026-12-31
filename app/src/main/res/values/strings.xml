@@ -1,0 +1,588 @@
+<resources>
+    <string name="app_name" translatable="false">CamesLauncher</string>
+
+    <!-- Home screen -->
+    <string name="search">Cari</string>
+    <string name="glass_prompt_title">Aktifkan efek kaca</string>
+    <string name="glass_prompt_body">Untuk memburamkan wallpaper, launcher perlu izin Akses semua file. Hanya dengan itu Android membagikan gambar wallpaper.</string>
+
+    <!-- Long-press menu -->
+    <string name="menu_remove_app">Copot Pemasangan</string>
+    <string name="menu_app_info">Info Aplikasi</string>
+    <string name="menu_add_to_dock">Tambah ke Dock</string>
+    <string name="menu_remove_from_dock">Keluarkan dari Dock</string>
+    <string name="menu_dock_full">Dock penuh</string>
+    <string name="menu_hide_app">Sembunyikan Aplikasi</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Kembali</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_reset">Atur ulang</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+
+    <!-- Settings: main page -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="default_home_select">Pilih layar utama default</string>
+    <string name="default_home_active">CamesLauncher sudah jadi layar utama</string>
+    <string name="row_general">Umum</string>
+    <string name="row_language">Bahasa</string>
+    <string name="row_grid">Kisi Layar</string>
+    <string name="row_transition">Efek Transisi</string>
+    <string name="row_animations">Animasi Aplikasi</string>
+    <string name="row_hidden_apps">Aplikasi Tersembunyi</string>
+    <string name="row_change_icon">Ganti Ikon Aplikasi</string>
+    <string name="row_change_name">Ganti Nama Aplikasi</string>
+    <string name="row_dynamic_color">Warna Dinamis</string>
+    <string name="row_version">Versi</string>
+    <string name="row_license">Lisensi</string>
+
+    <!-- Settings: general -->
+    <string name="general_hide_navigation">Sembunyikan navigasi</string>
+    <string name="general_blur">Efek blur</string>
+    <string name="general_custom_text_size">Ukuran teks kustom</string>
+    <string name="general_wallpaper_access">Izinkan akses wallpaper</string>
+    <string name="general_wallpaper_access_body">Efek blur perlu membaca wallpaper. Android cuma mengizinkan lewat akses Semua file; CamesLauncher tidak membaca yang lain.</string>
+
+    <!-- Settings: transition -->
+    <string name="transition_section">Halaman layar utama</string>
+    <string name="effect_default">Bawaan</string>
+    <string name="effect_rotation">Putar</string>
+    <string name="effect_flip">Balik</string>
+    <string name="effect_zoom_in">Perbesar</string>
+    <string name="effect_alpha">Pudar</string>
+
+    <!-- Settings: animations -->
+    <string name="animations_resume">Animasi kembali</string>
+    <string name="animations_resume_description">Ikon muncul membesar saat kamu kembali ke layar utama.</string>
+    <string name="animations_open_close">Animasi buka/tutup aplikasi</string>
+    <string name="animations_open_close_description">Aplikasi membesar dari ikonnya saat dibuka.</string>
+
+    <!-- Settings: app customization -->
+    <string name="hidden_apps_description">Aplikasi tersembunyi hilang dari layar utama tapi tetap terpasang.</string>
+    <string name="change_icon_description">Ketuk aplikasi untuk memilih gambar galeri sebagai ikonnya.</string>
+    <string name="change_name_description">Ketuk aplikasi untuk mengganti nama di bawah ikonnya.</string>
+    <string name="icon_import_failed">Gambar ini tidak bisa dibaca</string>
+    <string name="rename_title">Ganti nama aplikasi</string>
+    <string name="rename_original">Nama asli: %1$s</string>
+    <string name="license_summary">CamesLauncher is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License, version 3 or (at your option) any later version. It comes with ABSOLUTELY NO WARRANTY.</string>
+    <string name="license_show_gpl">Lihat lisensi GPL 3.0</string>
+    <string name="license_show_cames">Lihat lisensi Cames</string>
+    <string name="folder_default_name">Folder</string>
+    <string name="menu_edit_home">Edit Layar Utama</string>
+    <string name="menu_rename_folder">Ganti Nama</string>
+    <string name="edit_edit">Edit</string>
+    <string name="edit_done">Selesai</string>
+    <string name="edit_customize">Sesuaikan</string>
+    <string name="edit_wallpapers">Wallpaper</string>
+    <string name="remove_dialog_title">Hapus “%1$s”?</string>
+    <string name="remove_dialog_message">Aplikasinya tetap terpasang, cuma hilang dari layar utama.</string>
+    <string name="remove_dialog_remove_from_home">Hapus dari layar utama</string>
+    <string name="remove_dialog_uninstall">Copot aplikasi</string>
+    <string name="row_import">Impor Tata Letak</string>
+    <string name="import_title">Impor tata letak</string>
+    <string name="import_description">Pindahkan layar utama dari launcher lain: halaman, folder, dan dock. Berlaku untuk launcher berbasis Launcher3 Android, misalnya iOS27L.</string>
+    <string name="import_choose_launcher">Launcher</string>
+    <string name="import_no_launchers">Tidak ada launcher yang cocok.</string>
+    <string name="import_not_allowed">Launcher ini tidak mengizinkan tata letaknya dibaca.</string>
+    <string name="import_summary">Yang akan diimpor</string>
+    <string name="import_pages">Halaman</string>
+    <string name="import_folders">Folder</string>
+    <string name="import_apps_on_home">Aplikasi di layar utama</string>
+    <string name="import_remove_others">Hapus aplikasi lain dari layar utama</string>
+    <string name="import_widgets_note">Widget belum ikut diimpor. Aplikasi yang dihapus dari layar utama tetap terpasang.</string>
+    <string name="import_action">Impor</string>
+    <string name="import_confirm_title">Impor dari %1$s?</string>
+    <string name="import_confirm_message">Tata letak layar utama sekarang akan diganti.</string>
+    <string name="import_done">Layar utama sudah diimpor</string>
+    <plurals name="import_remove_others_count">
+        <item quantity="one">%d aplikasi tidak ada di layar utamanya</item>
+        <item quantity="other">%d aplikasi tidak ada di layar utamanya</item>
+    </plurals>
+    <string name="menu_add_to_home">Tambah ke Layar Utama</string>
+    <string name="library_title">Pustaka Aplikasi</string>
+    <string name="library_suggestions">Saran</string>
+    <string name="library_recently_added">Baru ditambahkan</string>
+    <string name="library_other">Lainnya</string>
+    <string name="search_suggestions">Saran</string>
+    <string name="search_show_more">Lihat Lainnya</string>
+    <string name="search_show_less">Lihat Sedikit</string>
+    <string name="search_hint">Cari</string>
+    <string name="search_web">Cari “%1$s” di web</string>
+
+    <!-- Interface settings -->
+    <string name="row_glass">Kaca &amp; Blur</string>
+    <string name="row_icons">Ikon</string>
+    <string name="row_home_screen">Layar Utama &amp; Dock</string>
+    <string name="row_context_menu">Menu Konteks</string>
+    <string name="glass_section_panels">Dock, tombol, dan menu</string>
+    <string name="glass_tint">Kecerahan kaca</string>
+    <string name="glass_edge">Kilau tepi</string>
+    <string name="glass_style">Gaya kaca</string>
+    <string name="glass_style_frosted">Buram</string>
+    <string name="glass_style_liquid">Liquid</string>
+    <string name="graphics_quality">Kualitas grafis</string>
+    <string name="graphics_quality_auto">Otomatis</string>
+    <string name="graphics_quality_high">Tinggi</string>
+    <string name="graphics_quality_efficient">Hemat</string>
+    <string name="glass_refraction">Pembiasan</string>
+    <string name="glass_tilt_light">Sorotan ikut kemiringan</string>
+    <string name="glass_section_background">Latar belakang</string>
+    <string name="glass_home_blur">Blur di belakang folder dan menu</string>
+    <string name="glass_home_blur_radius">Kekuatan blur</string>
+    <string name="icons_size">Ukuran ikon</string>
+    <string name="icons_corner">Kebulatan sudut</string>
+    <string name="icons_labels">Nama aplikasi</string>
+    <string name="icons_edge">Sorotan tepi</string>
+    <string name="icons_footer">0% jadi kotak, 100% jadi lingkaran.</string>
+    <string name="icons_section_appearance">Tampilan</string>
+    <string name="icons_appearance_default">Bawaan</string>
+    <string name="icons_appearance_dark">Gelap</string>
+    <string name="icons_appearance_tinted">Berwarna</string>
+    <string name="icons_appearance_auto">Otomatis</string>
+    <string name="icons_tint_custom">Warnai juga ikon kustom</string>
+    <string name="icons_section_tint">Warna ikon</string>
+    <string name="icons_tint_wallpaper">Dari wallpaper</string>
+    <string name="icons_tint_saturation">Kepekatan</string>
+    <string name="home_section_dock">Dock</string>
+    <string name="home_show_dock">Tampilkan dock</string>
+    <string name="home_dock_background">Latar dock</string>
+    <string name="home_dock_apps">Aplikasi di dock</string>
+    <string name="home_section_pages">Halaman</string>
+    <string name="home_page_pill">Tombol cari dan titik halaman</string>
+    <string name="home_app_library">Pustaka Aplikasi</string>
+    <string name="menu_dim">Peredupan latar</string>
+    <string name="menu_section_items">Item</string>
+    <string name="menu_shortcuts">Pintasan aplikasi</string>
+    <string name="menu_dock_toggle">Tambah ke / hapus dari dock</string>
+    <string name="menu_rename_folder_setting">Ganti nama folder</string>
+    <string name="edit_add_widget">Tambah Widget</string>
+    <string name="widget_add">Tambah widget</string>
+    <string name="widget_gallery_search">Cari widget</string>
+    <string name="widget_remove">Hapus widget</string>
+    <string name="stack_edit">Edit tumpukan</string>
+    <string name="stack_remove">Hapus tumpukan</string>
+    <string name="stack_smart">Tumpukan pintar</string>
+    <string name="stack_smart_description">Beberapa widget di satu tempat. Geser atas atau bawah untuk melihat berikutnya.</string>
+    <string name="stack_take_out">Pindah ke layar utama</string>
+    <string name="stack_remove_widget">Keluarkan dari tumpukan</string>
+    <string name="stack_reorder">Atur urutan</string>
+    <string name="widget_choose_photo">Pilih foto</string>
+    <string name="widget_clock">Jam</string>
+    <string name="widget_calendar">Kalender</string>
+    <string name="widget_weather">Cuaca</string>
+    <string name="widget_photo">Foto</string>
+    <string name="widget_battery">Baterai</string>
+    <string name="widget_suggestions">Saran aplikasi</string>
+    <string name="widget_clock_description">Lihat waktu di tempatmu dan di seluruh dunia.</string>
+    <string name="widget_calendar_description">Pantau tanggal dan acara mendatang.</string>
+    <string name="widget_weather_description">Lihat cuaca saat ini dan prakiraan suatu lokasi.</string>
+    <string name="widget_photo_description">Pajang foto favorit di layar utama.</string>
+    <string name="widget_battery_description">Lihat level baterai HP.</string>
+    <string name="widget_suggestions_description">Dapatkan saran aplikasi sesuai kebiasaanmu.</string>
+    <string name="widget_variant_clock">Jam</string>
+    <string name="widget_variant_world_clock">Jam dunia</string>
+    <string name="widget_variant_month">Bulan</string>
+    <string name="widget_variant_up_next">Berikutnya</string>
+    <string name="widget_variant_weather_snapshot">Ringkasan cuaca</string>
+    <string name="widget_variant_hourly">Per jam</string>
+    <string name="widget_variant_full_forecast">Prakiraan lengkap</string>
+    <string name="widget_variant_photo_small">Foto kecil</string>
+    <string name="widget_variant_photo_medium">Foto sedang</string>
+    <string name="widget_variant_photo_large">Foto besar</string>
+    <string name="widget_variant_status">Status</string>
+    <string name="widget_variant_app_suggestion">Saran aplikasi</string>
+    <string name="city_now">Kini</string>
+    <string name="city_paris">Paris</string>
+    <string name="city_new_york">New York</string>
+    <string name="city_london">London</string>
+    <string name="clock_today">Hari ini</string>
+    <string name="clock_tomorrow">Besok</string>
+    <string name="clock_yesterday">Kemarin</string>
+    <string name="clock_offset_hours">%1$sJAM</string>
+    <string name="calendar_no_permission">Ketuk untuk menampilkan acaramu.</string>
+    <string name="calendar_no_events">Tidak ada acara lagi</string>
+    <string name="calendar_all_day">Sepanjang hari</string>
+    <string name="weather_high_low">T:%1$s R:%2$s</string>
+    <string name="weather_set_location">Ketuk untuk memilih lokasi</string>
+    <string name="weather_loading">Memuat cuaca…</string>
+    <string name="weather_clear">Cerah</string>
+    <string name="weather_mainly_clear">Umumnya cerah</string>
+    <string name="weather_partly_cloudy">Cerah berawan</string>
+    <string name="weather_cloudy">Berawan</string>
+    <string name="weather_fog">Berkabut</string>
+    <string name="weather_drizzle">Gerimis</string>
+    <string name="weather_rain">Hujan</string>
+    <string name="weather_freezing_rain">Hujan beku</string>
+    <string name="weather_snow">Salju</string>
+    <string name="weather_showers">Hujan lokal</string>
+    <string name="weather_snow_showers">Hujan salju</string>
+    <string name="weather_thunderstorm">Badai petir</string>
+    <string name="weather_location">Lokasi</string>
+    <string name="weather_current_location">Lokasi saat ini</string>
+    <string name="weather_search_city">Cari kota</string>
+    <string name="weather_search_hint">Nama kota</string>
+
+    <!-- First-run setup (onboarding) -->
+    <string name="onboarding_hello_description">Halo</string>
+    <string name="onboarding_logo_description">Logo CamesLauncher</string>
+    <string name="onboarding_welcome_title">Selamat datang di %1$s</string>
+    <string name="onboarding_continue">Lanjut</string>
+    <string name="onboarding_not_now">Nanti Saja</string>
+    <string name="onboarding_progress">Langkah %1$d dari %2$d</string>
+    <string name="onboarding_language_title">Pilih Bahasa</string>
+    <string name="onboarding_home_title">Jadikan CamesLauncher Layar Utama</string>
+    <string name="onboarding_home_body">Supaya tombol dan gestur Beranda membawamu ke sini.</string>
+    <string name="onboarding_home_action">Jadikan Default</string>
+    <string name="onboarding_wallpaper_title">Izinkan Akses Wallpaper</string>
+    <string name="onboarding_wallpaper_body">Di Android namanya Akses semua file. CamesLauncher hanya membaca wallpaper untuk diburamkan di bawah kaca.</string>
+    <string name="onboarding_wallpaper_action">Izinkan</string>
+    <string name="onboarding_import_title">Impor Layar Utama</string>
+    <string name="onboarding_import_body">Bawa halaman, folder, dan dock dari launcher sebelumnya.</string>
+    <string name="onboarding_appearance_title">Pilih Tampilan Ikon</string>
+    <string name="onboarding_appearance_body">Mengubah semua ikon di Layar Utama.</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_grid_title">Pilih Kisi</string>
+    <string name="onboarding_grid_body">Jumlah aplikasi di tiap halaman.</string>
+    <string name="onboarding_home_screen_title">Atur Layar Utama</string>
+    <string name="onboarding_home_screen_body">Dock, tombol cari, dan Pustaka Aplikasi.</string>
+    <string name="onboarding_widgets_title">Tambah Widget</string>
+    <string name="onboarding_widgets_body">Ditaruh di atas halaman pertama. Tahan Layar Utama untuk menambah lagi.</string>
+    <string name="onboarding_widget_none">Tanpa Widget</string>
+    <string name="onboarding_style_title">Pilih Gaya</string>
+    <string name="onboarding_style_body">Panel kaca dan warna aksen.</string>
+    <string name="onboarding_motion_title">Pilih Animasi</string>
+    <string name="onboarding_motion_body">Cara halaman digeser dan aplikasi dibuka.</string>
+    <string name="onboarding_gestures_title">Atur Gestur</string>
+    <string name="onboarding_gestures_body">Fungsi geser dan ketuk di Layar Utama.</string>
+    <string name="onboarding_menu_title">Atur Menu</string>
+    <string name="onboarding_menu_body">Yang muncul saat aplikasi ditahan.</string>
+    <string name="onboarding_done_title">Semua Siap</string>
+    <string name="onboarding_done_body">Semua bisa diubah lagi di Pengaturan.</string>
+    <string name="onboarding_go_home">Ke Layar Utama</string>
+    <string name="onboarding_open_settings">Buka Pengaturan</string>
+    <string name="finish_setup_title">Selesaikan penyiapan</string>
+
+    <!-- Settings: screen grid, icon sizes by area, layout lock -->
+    <string name="grid_columns">Kolom</string>
+    <string name="grid_rows">Baris</string>
+    <string name="grid_section_margins">Margin</string>
+    <string name="grid_margin_side">Samping</string>
+    <string name="grid_margin_top">Atas</string>
+    <string name="grid_margin_bottom">Bawah</string>
+    <string name="grid_alignment">Posisi vertikal</string>
+    <string name="grid_align_top">Atas</string>
+    <string name="grid_align_center">Tengah</string>
+    <string name="grid_align_bottom">Bawah</string>
+    <string name="grid_apply">Terapkan</string>
+    <string name="grid_too_small">Ada widget di layar utama yang tidak muat di kisi ini.</string>
+    <string name="icons_section_areas">Ukuran per area</string>
+    <string name="area_home">Layar utama</string>
+    <string name="area_dock">Dock</string>
+    <string name="area_folders">Folder</string>
+    <string name="area_custom">Kustom</string>
+    <string name="area_custom_icon_size">Ukuran ikon sendiri</string>
+    <string name="area_custom_label_size">Ukuran nama sendiri</string>
+    <string name="area_label_size">Ukuran nama</string>
+    <string name="area_labels_default">Bawaan</string>
+    <string name="area_labels_show">Tampilkan</string>
+    <string name="area_labels_hide">Sembunyikan</string>
+    <string name="home_section_layout">Tata letak</string>
+    <string name="layout_lock">Kunci tata letak layar utama</string>
+    <string name="import_locked">Tata letak terkunci. Buka kuncinya untuk mengimpor.</string>
+
+    <!-- App Library customization -->
+    <string name="library_pinned">Disematkan</string>
+    <string name="library_all_apps">Semua aplikasi</string>
+    <string name="library_view_switch">Tampilan: %1$s</string>
+    <string name="library_view_categories">Kategori</string>
+    <string name="library_view_grid">Kisi</string>
+    <string name="library_view_list">Daftar</string>
+    <string name="library_choose_category">Kategori</string>
+    <string name="library_category_automatic">Otomatis</string>
+    <string name="menu_library_pin">Sematkan di Pustaka</string>
+    <string name="menu_library_unpin">Lepas sematan</string>
+    <string name="menu_library_category">Kategori…</string>
+    <string name="menu_library_category_setting">Kategori di Pustaka Aplikasi</string>
+    <string name="library_section_view">Tampilan</string>
+    <string name="library_section_smart">Grup pintar</string>
+    <string name="library_section_new_apps">Aplikasi baru</string>
+    <string name="library_new_home">Layar utama dan Pustaka Aplikasi</string>
+    <string name="library_new_library_only">Pustaka Aplikasi saja</string>
+    <string name="library_page_off">Halaman Pustaka Aplikasi dimatikan di pengaturan layar utama &amp; dock. Aplikasinya tetap bisa dicari.</string>
+    <string name="library_new_category">Kategori baru</string>
+    <string name="library_section_order">Urutan</string>
+    <string name="library_move_up">Naikkan</string>
+    <string name="library_move_down">Turunkan</string>
+    <string name="library_reorder">Atur urutan</string>
+    <string name="library_category_name">Nama</string>
+    <string name="library_name_empty">Masukkan nama.</string>
+    <string name="library_name_duplicate">Kategori dengan nama ini sudah ada.</string>
+    <string name="library_name_limit">Kategori tidak bisa ditambah lagi.</string>
+    <string name="library_in_category">Di kategori ini</string>
+    <string name="library_other_apps">Aplikasi lain</string>
+    <string name="library_delete_category">Hapus kategori</string>
+    <string name="library_delete_confirm">Ketuk lagi untuk menghapus</string>
+    <string name="library_delete_footer">Aplikasinya kembali ke kategori otomatis.</string>
+    <string name="library_add_apps">Tambah aplikasi</string>
+    <plurals name="library_app_count">
+        <item quantity="one">%d aplikasi</item>
+        <item quantity="other">%d aplikasi</item>
+    </plurals>
+
+    <string name="gestures_home">Gestur &amp; navigasi</string>
+    <string name="gesture_assignments">Gestur</string>
+    <string name="gesture_home_behavior">Saat kembali ke layar utama</string>
+    <string name="gesture_swipe_up">Geser ke atas</string>
+    <string name="gesture_swipe_down">Geser ke bawah</string>
+    <string name="gesture_double_tap">Ketuk dua kali area kosong</string>
+    <string name="gesture_repeat_home">Tekan Home lagi</string>
+    <string name="gesture_none">Tidak ada aksi</string>
+    <string name="gesture_open_app">Buka aplikasi</string>
+    <string name="home_main_page">Halaman utama</string>
+    <string name="home_return_stay">Tetap di halaman terakhir</string>
+    <string name="home_return_main">Balik ke halaman utama</string>
+    <string name="home_page_number">Halaman %1$d</string>
+    <string name="home_show_today">Tampilkan Hari Ini</string>
+    <string name="home_haptics">Getaran sentuh</string>
+    <string name="gesture_library_unavailable">Pustaka Aplikasi (nonaktif)</string>
+    <string name="gesture_app_unavailable">%1$s · profil %2$s (tidak tersedia)</string>
+    <string name="gesture_app_name">%1$s · profil %2$s</string>
+    <string name="gesture_profile">Profil %1$s</string>
+    
+    
+    
+    
+    
+    <string name="island_allow">Izinkan</string>
+    <string name="island_allowed">Diizinkan</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="island_window_description">Dipakai gestur layar utama untuk membuka notifikasi, panel cepat, atau mengunci layar. Tidak bisa membaca isi layar.</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="island_access_unavailable">Layar akses ini tidak tersedia</string>
+    <!-- Settings: folders -->
+    <string name="folders_panel">Panel folder</string>
+    <string name="folders_width">Lebar</string>
+    <string name="folders_height">Tinggi</string>
+    <string name="folders_dim">Peredupan latar</string>
+    <string name="folders_custom_glass">Kaca khusus folder</string>
+    <string name="folders_content">Isi</string>
+    <string name="folders_show_title">Tampilkan nama folder</string>
+    <string name="folders_title_size">Ukuran nama folder</string>
+    <string name="folders_page_indicator">Indikator halaman</string>
+    <string name="folders_app_icons">Ikon dan nama aplikasi</string>
+    <string name="badges_section">Lencana notifikasi</string>
+    <string name="badges_off">Mati</string>
+    <string name="badges_number">Angka</string>
+    <string name="badges_dot">Titik</string>
+    <string name="badges_access">Akses notifikasi</string>
+    <string name="badges_connect">Sambungkan lagi</string>
+    <plurals name="icon_badge_description">
+        <item quantity="one">%1$s, %2$d notifikasi</item>
+        <item quantity="other">%1$s, %2$d notifikasi</item>
+    </plurals>
+
+    <!-- Settings: main screen sections & navigation -->
+    <string name="settings_section_home">Layar Utama</string>
+    <string name="settings_section_appearance">Tampilan &amp; Gerak</string>
+    <string name="settings_section_controls">Kontrol &amp; Fitur</string>
+    <string name="settings_section_apps">Aplikasi</string>
+    <string name="settings_section_system">Sistem</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="gesture_section_navigation">Navigasi</string>
+    <string name="gesture_notifications">Notifikasi</string>
+    <string name="gesture_quick_settings">Panel cepat</string>
+    <string name="gesture_lock_screen">Kunci layar</string>
+    <string name="gesture_accessibility_required">Aktifkan layanan aksesibilitas CamesLauncher di Pengaturan untuk memakai gestur ini</string>
+    <string name="gesture_enable_accessibility">Layanan aksesibilitas</string>
+    <string name="gesture_accessibility_footer">Dibutuhkan untuk gestur notifikasi, panel cepat, dan kunci layar. CamesLauncher tidak membaca layarmu.</string>
+    <string name="row_backup">Cadangkan &amp; Pulihkan</string>
+    <string name="backup_title">Cadangkan &amp; pulihkan</string>
+    <string name="backup_export_section">Cadangan</string>
+    <string name="backup_export_button">Ekspor ke file .zfl</string>
+    <string name="backup_export_note">Menyimpan halaman, dock, folder, Pustaka Aplikasi, pengaturan, nama dan ikon kustom, serta foto widget.</string>
+    <string name="backup_export_done">Cadangan tersimpan</string>
+    <string name="backup_export_failed">Gagal menyimpan cadangan</string>
+    <string name="backup_restore_section">Pulihkan</string>
+    <string name="backup_choose_file">Pilih file .zfl</string>
+    <string name="backup_preview_section">Isi cadangan</string>
+    <string name="backup_date">Dibuat</string>
+    <string name="backup_version">Versi aplikasi</string>
+    <string name="backup_dock">Item dock</string>
+    <string name="backup_widgets">Widget bawaan</string>
+    <string name="backup_custom_icons">Ikon kustom</string>
+    <string name="backup_widget_photos">Foto widget</string>
+    <string name="backup_app_widgets_warning">Widget aplikasi lain (%1$d) tidak bisa dipulihkan di perangkat lain atau setelah pasang ulang, jadi dilewati. Widget bawaan dan tumpukan tetap ada.</string>
+    <string name="backup_locked">Buka kunci tata letak sebelum memulihkan.</string>
+    <string name="backup_restore_button">Pulihkan cadangan</string>
+    <string name="backup_confirm_title">Pulihkan cadangan ini?</string>
+    <string name="backup_confirm_message">Tata letak, pengaturan, ikon kustom, dan foto widget sekarang akan diganti.</string>
+    <string name="backup_restore_done">Cadangan dipulihkan</string>
+    <string name="backup_invalid_file">File cadangan tidak bisa dibaca</string>
+    <string name="backup_unsupported_version">Cadangan ini dibuat oleh CamesLauncher versi lebih baru</string>
+
+    <!-- Spotlight calculator and settings search -->
+    <string name="search_calc_copied">Disalin</string>
+    <string name="search_calc_copy">Salin hasil</string>
+    <string name="search_settings_subtitle">Pengaturan CamesLauncher</string>
+    <string name="search_kw_home_screen">home screen dock apps pill search dots page library</string>
+    <string name="search_kw_grid">grid columns rows margins alignment layout</string>
+    <string name="search_kw_folders">folders folder panel width height dim title font size</string>
+    <string name="search_kw_app_library">app library categories grid list pinned smart groups</string>
+    <string name="search_kw_icons">icons icon size corner squircle labels font text dark tinted badge</string>
+    <string name="search_kw_glass">glass blur frosted liquid refraction brightness wallpaper</string>
+    <string name="search_kw_transition">transition page scroll rotation flip zoom alpha</string>
+    <string name="search_kw_animations">animations motion resume open close</string>
+    <string name="search_kw_home_behavior">gestures navigation swipe double tap home button haptics vibration</string>
+    <string name="search_kw_context_menu">context menu long press shortcuts dim</string>
+    
+    <string name="search_kw_weather">weather city location forecast temperature</string>
+    <string name="search_kw_hidden_apps">hidden apps hide unhide</string>
+    <string name="search_kw_app_icons">change app icon custom icon gallery</string>
+    <string name="search_kw_app_names">change app name rename custom label</string>
+    <string name="search_kw_backup">backup restore export zfl zip</string>
+    <string name="search_kw_import">import layout launcher</string>
+    <string name="search_kw_language">language locale translation english</string>
+    <string name="search_kw_license">license gpl open source</string>
+    <!-- Under the icon of an app being installed, instead of its name (iOS wording). -->
+    <string name="install_waiting">Menunggu…</string>
+    <string name="install_loading">Memuat…</string>
+    <string name="install_installing">Memasang…</string>
+    <!-- Settings: Animation tuning -->
+    <string name="tune_title">Animation tuning</string>
+    <string name="tune_section_open">Open</string>
+    <string name="tune_section_close">Close</string>
+    <string name="tune_section_look">Colour and corners</string>
+    <string name="tune_section_others">Other icons and dock</string>
+    <string name="tune_press_time">Press time</string>
+    <string name="tune_press_time_desc">How long the tapped icon takes to press in before it grows.</string>
+    <string name="tune_press_size">Press size</string>
+    <string name="tune_press_size_desc" formatted="false">How small the icon gets when pressed. 100% means no press.</string>
+    <string name="tune_grow_time">Grow time</string>
+    <string name="tune_grow_time_desc">How long the icon takes to grow from pressed to full screen.</string>
+    <string name="tune_easing_x1">Easing x1</string>
+    <string name="tune_easing_y1">Easing y1</string>
+    <string name="tune_easing_x2">Easing x2</string>
+    <string name="tune_easing_y2">Easing y2</string>
+    <string name="tune_open_x1_desc">Start of the open curve: how long it stays slow. Higher means a gentler start.</string>
+    <string name="tune_open_y1_desc">Start of the open curve: how hard it pushes. 0 starts from rest; higher jumps ahead sooner.</string>
+    <string name="tune_open_x2_desc">End of the open curve: when it starts braking. Lower means an earlier, softer landing.</string>
+    <string name="tune_open_y2_desc">End of the open curve: 1 settles exactly. Above 1 it goes past the end first (the press dips below its size).</string>
+    <string name="tune_per_ring">Per-ring close</string>
+    <string name="tune_per_ring_desc">Each card closes with its own ring of icons: middle fast, edge and dock slower (the earlier look). Close time sets the middle; the close easing is not used.</string>
+    <string name="tune_close_time">Close time</string>
+    <string name="tune_close_time_desc">How long the card takes to shrink back into its icon (with Per-ring close: the middle icon).</string>
+    <string name="tune_close_x1_desc">Start of the close curve: how long it stays slow. Higher means a gentler start.</string>
+    <string name="tune_close_y1_desc">Start of the close curve: how hard it pushes. 0 starts from rest; higher jumps ahead sooner.</string>
+    <string name="tune_close_x2_desc">End of the close curve: when it starts braking. Lower means an earlier, softer landing.</string>
+    <string name="tune_close_y2_desc">End of the close curve: 1 settles exactly. Above 1 the card reaches its icon early and waits there.</string>
+    <string name="tune_color_start">Colour starts at</string>
+    <string name="tune_color_start_desc">How far the card has grown before the icon starts turning into the app colour.</string>
+    <string name="tune_color_end">Colour full at</string>
+    <string name="tune_color_end_desc">How far the card has grown when it is fully the app colour.</string>
+    <string name="tune_close_color_full">Close: colour until</string>
+    <string name="tune_close_color_full_desc" formatted="false">On close, the card keeps the app colour until it has shrunk to this size (100% = full screen).</string>
+    <string name="tune_close_color_gone">Close: icon by</string>
+    <string name="tune_close_color_gone_desc">On close, the card is fully back to the icon by this size.</string>
+    <string name="tune_screen_corner">Full-screen corner</string>
+    <string name="tune_screen_corner_desc">Corner size once the card fills the screen. Screen matches your phone corners.</string>
+    <string name="tune_corner_screen">Screen</string>
+    <string name="tune_icon_time">Icon timing</string>
+    <string name="tune_icon_time_desc">How long the other icons take to fly out and back. 2x is twice as long.</string>
+    <string name="tune_icon_spread">Icon spread</string>
+    <string name="tune_icon_spread_desc">How far the other icons fly out. 0 keeps them still.</string>
+    <string name="tune_dock_delay">Dock delay</string>
+    <string name="tune_dock_delay_desc">How long the dock waits before it drops away when an app opens.</string>
+    <string name="tune_splash_fit">Icon at splash size</string>
+    <string name="tune_splash_fit_desc">The icon stays at the size the app splash screen shows it (so text like 77 is not blown up), on its own background colour that turns into the app colour.</string>
+    <string name="tune_splash_icon">Splash icon size</string>
+    <string name="tune_splash_icon_desc">Size of the icon on the app splash screen, used by Icon at splash size.</string>
+    <string name="tune_reset">Reset to defaults</string>
+    <string name="row_software_update">Pembaruan aplikasi</string>
+    <string name="update_title">Pembaruan</string>
+    <string name="update_badge_description">Ada pembaruan</string>
+    <string name="update_up_to_date">CamesLauncher sudah versi terbaru</string>
+    <string name="update_version_title">CamesLauncher %1$s</string>
+    <string name="update_current_version">Versi %1$s</string>
+    <string name="update_last_checked">Terakhir dicek %1$s</string>
+    <string name="update_whats_new">Yang Baru</string>
+    <string name="update_more">Selengkapnya</string>
+    <string name="update_check">Cek Pembaruan</string>
+    <string name="update_checking">Mengecek…</string>
+    <string name="update_download_install">Unduh dan Instal</string>
+    <string name="update_downloading">Mengunduh… %1$d%%</string>
+    <string name="update_install">Instal</string>
+    <string name="update_installing">Menginstal…</string>
+    <string name="update_try_again">Coba Lagi</string>
+    <string name="update_open_release_page">Buka Halaman Rilis</string>
+    <string name="update_skip">Lewati Versi Ini</string>
+    <string name="update_options_section">Opsi</string>
+    <string name="update_auto_check">Cek Otomatis</string>
+    <string name="update_notifications">Notifikasi Pembaruan</string>
+    <string name="update_wifi_only">Unduh lewat Wi-Fi saja</string>
+    <string name="update_updated_to">Sudah diperbarui ke %1$s</string>
+    <string name="update_error_network">Tidak bisa terhubung ke GitHub. Periksa koneksi.</string>
+    <string name="update_error_rate_limited">GitHub sedang membatasi permintaan. Coba lagi sejam lagi.</string>
+    <string name="update_error_invalid">Informasi rilis tidak bisa dibaca.</string>
+    <string name="update_error_metered">Sambungkan ke Wi-Fi, atau matikan opsi unduh hanya lewat Wi-Fi.</string>
+    <string name="update_error_space">Penyimpanan tidak cukup untuk pembaruan.</string>
+    <string name="update_error_checksum">Unduhan rusak dan sudah dihapus.</string>
+    <string name="update_error_package">Unduhan bukan CamesLauncher yang lebih baru dan sudah dihapus.</string>
+    <string name="update_error_backup">Gagal mencadangkan pengaturan, jadi tidak ada yang dipasang.</string>
+    <string name="update_error_install">Pembaruan tidak bisa dipasang.</string>
+    <string name="update_manual_debug">Build ini hanya bisa diperbarui manual. Unduh versi baru dari halaman rilis.</string>
+    <string name="update_manual_signature">Rilis ini ditandatangani dengan kunci berbeda, jadi harus dipasang manual.</string>
+    <string name="update_notification_title">CamesLauncher %1$s tersedia</string>
+    <string name="update_notification_text">Ketuk untuk melihat yang baru.</string>
+    <string name="update_downloading_title">Mengunduh CamesLauncher %1$s</string>
+    <string name="update_channel_name">Pembaruan aplikasi</string>
+    <string name="update_channel_description">Versi baru CamesLauncher dan progres unduhan.</string>
+    <string name="update_install_permission_unavailable">Pengaturan izin pasang tidak bisa dibuka.</string>
+    <string name="update_no_browser">Tidak ada browser untuk membuka halaman rilis.</string>
+    <string name="backup_pre_update_section">Sebelum pembaruan</string>
+    <string name="backup_pre_update_row">%1$s → %2$s</string>
+    <string name="search_kw_update">update software version upgrade release new</string>
+    <string name="home_remove_all">Hapus semua aplikasi dari layar utama</string>
+    <string name="home_remove_all_confirm">Ketuk lagi untuk menghapus semua</string>
+    <string name="menu_remove_from_home">Hapus dari Layar Utama</string>
+    <string name="onboarding_empty_home">Mulai dengan layar utama kosong</string>
+    <string name="glass_example_auto">Otomatis: kaca tembus wallpaper</string>
+    <string name="glass_example_tint">Hanya warna: kaca polos</string>
+</resources>
